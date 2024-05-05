@@ -5,3 +5,5 @@
    2. map
    3. time
    4. limit of users
+4. reactions
+5. chat
